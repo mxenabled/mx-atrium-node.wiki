@@ -23,6 +23,6 @@ const user = {
 
 atriumApi.createUser(user)
 .then(response => {
-  console.log(response.user)
+  console.log(response.user);
 });
 ```
