@@ -6,9 +6,9 @@ This is a Node.js wrapper for the MX Atrium API. It provides helper methods for 
 
 ### Usage ####
 ```
-const Atrium = require('mx-atrium');
+const atrium = require('mx-atrium');
 
-const atriumApi = new Atrium(apiKey, clientId, url);
+const atriumApi = new atrium.AtriumClient(apiKey, clientId, url);
 
 atriumApi.listUsers()
 .then(response => {
